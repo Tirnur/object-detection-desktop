@@ -1,0 +1,5 @@
+ultralytics
+PyQt6
+Pillow
+pyinstaller
+customtkinter
